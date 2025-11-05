@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+.title {
+    color: #f0e68c;
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 0 0 20px rgba(240, 230, 140, 0.5);
+    font-weight: 300;
+    letter-spacing: 0.1em;
+}
+
+.instructions {
+    color: #b8c5d6;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.instructions strong {
+    color: #f0e68c;
+}
+
+#gardenCanvas {
+    background: radial-gradient(circle at center, rgba(30, 40, 60, 0.8), rgba(15, 20, 30, 0.95));
+    border-radius: 15px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5),
+                inset 0 0 50px rgba(100, 150, 200, 0.1);
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+#gardenCanvas:active {
+    cursor: grabbing;
+}
